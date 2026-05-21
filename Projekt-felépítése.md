@@ -1,0 +1,12 @@
+## Parancsok tulajdonságai
+- Minden parancs az alábbi tulajdonságokkal rendelkezhet:
+   - `name: string`: a parancs neve, ami regisztrálva lesz
+   - `description: string`: a parancs kijelzett leírása
+   - `info: string`: a parancs hosszabb leírása, ami csak egyes esetekben lesz megjelenítve
+   - `dm_permission: boolean`: futtatható-e a parancs privát üzenetben
+   - `permission: PermissionFlagBits`: a felhasználó ezzel a jogosultsággal használhatja a parancsot
+   - `has_embed: boolean`: küld-e a parancs beágyazott üzenetet
+- Minden context menü parancs az alábbi tulajdonságokkal rendelkezhet:
+   - `name: string`: a parancs neve, ami regisztrálva lesz
+   - `type: ApplicationCommandType`: ilyen típuson használható a parancs
+   - `dm_permission: boolean`: futtatható-e a parancs privát üzenetben
