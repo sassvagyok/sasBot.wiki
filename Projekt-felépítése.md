@@ -28,3 +28,7 @@
 - Itt van kezelve a bemutatkozó üzenet, illetve számos parancs által konfigurált funkció (Autoroles/Saveroles/Farewell/Welcome/Customcommand)
 ### Distube eventek:
 - Itt vannak kezelve a zenelejátszás eventjei
+
+## Handler
+### CommandHandler:
+- A slash, context menü és egyedi parancsok regisztrációját végzi
