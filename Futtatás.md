@@ -13,7 +13,7 @@ git clone -b main https://github.com/sassvagyok/sasBot.git
 git clone -b dev https://github.com/sassvagyok/sasBot.git
 ```
 
-## .env konfiguráció
+## Első konfiguráció
 1. Nevezd át a `.env.example` fájlt `.env`-re és töltsd fel adatokkal:
 ```
 mainToken=[Fő Discord token]
