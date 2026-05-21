@@ -1,10 +1,9 @@
-## Futtatás
-### Szükséges függőségek
+## Szükséges függőségek
 - Node.js 22.x<=
 - MongoDB
 - FFMPEG
 
-### Projekt klónolása
+## Projekt klónolása
 - **Stabil verzió:**
 ```bash
 git clone -b main https://github.com/sassvagyok/sasBot.git
@@ -14,7 +13,7 @@ git clone -b main https://github.com/sassvagyok/sasBot.git
 git clone -b dev https://github.com/sassvagyok/sasBot.git
 ```
 
-### Első konfiguráció
+## .env konfiguráció
 1. Nevezd át a `.env.example` fájlt `.env`-re és töltsd fel adatokkal:
 ```
 mainToken=[Fő Discord token]
@@ -30,7 +29,7 @@ feedbackChannelId=[Csatorna a devServer-en, ahová a visszajelzések érkezzenek
 npm install
 ```
 
-### Indítás
+## Indítás
 - Ha a fő Discord tokennel akarod futtatni:
 ```
 npm start
