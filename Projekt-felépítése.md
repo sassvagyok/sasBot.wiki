@@ -26,5 +26,5 @@
     - modal kezelés
 ### Guild eventek:
 - Itt van kezelve a bemutatkozó üzenet, illetve számos parancs által konfigurált funkció (Autoroles/Saveroles/Farewell/Welcome/Customcommand)
-### Disutbe ventek:
+### Distube eventek:
 - Itt vannak kezelve a zenelejátszás eventjei
