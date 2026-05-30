@@ -1,9 +1,9 @@
-### 1. Szükséges függőségek
+## 1. Szükséges függőségek
 - [Node.js](https://nodejs.org/en) (>=24.16.0)
 - [MongoDB](https://www.mongodb.com/)
 - [FFMPEG](https://ffmpeg.org/)
 
-### 2. Projekt klónolása
+## 2. Projekt klónolása
 - **Stabil verzió (ajánlott):**
 ```bash
 git clone -b main https://github.com/sassvagyok/sasBot.git
@@ -13,7 +13,7 @@ git clone -b main https://github.com/sassvagyok/sasBot.git
 git clone -b dev https://github.com/sassvagyok/sasBot.git
 ```
 
-### 3. Első indítás előtt
+## 3. Első indítás előtt
 1. Nevezd át a `.env.example` fájlt a gyökérmappában `.env`-re és töltsd fel adatokkal:
 ```
 mainToken=[Fő Discord token]
@@ -31,7 +31,7 @@ feedbackChannelId=[Csatorna a devServer-en, ahová a visszajelzések érkezzenek
 npm install
 ```
 
-### 4. Indítás
+## 4. Indítás
 - Ha a fő Discord tokennel akarod futtatni:
 ```
 npm start
@@ -41,7 +41,7 @@ npm start
 npm run dev
 ```
 
-### 5. Opcionális konfiguráció
+## 5. Opcionális konfiguráció
 - A `config.json` módosításával az alábbiak konfigurálhatóak:
   - `status`: a bot státusz üzenete
   - `globallyDisabledCommands`: globálisan kikapcsolt parancsok listája
