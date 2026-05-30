@@ -13,12 +13,12 @@
 
 ## Eventek
 ### Kliens eventek
-- clientReady:
+- `clientReady`:
     - mongoose csatlakozás
     - időzítők elindítása
     - statisztikák kiírása
     - frissítések keresése
-- interactionCreate:
+- `interactionCreate`:
     - slash parancsok kezelése
     - context menü parancsok kezelése
     - hibák logolása
